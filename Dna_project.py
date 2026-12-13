@@ -13,7 +13,7 @@ gc = gc_content(seq)
 print("gc% =", gc)
 # %%
 # project-1[reverse complement as function]
-seq = input('enter your seq:').upper()
+
 def rev_comp(seq):
     rev = seq[::-1]
     comp = ""
@@ -34,7 +34,7 @@ print('reverse complement seq:', rev_comp(seq))
 
 # %%
 # project-2 [translate DNA to Protein]
-seq = input('enter your seq:').upper()
+
 def translate_dna(seq):
     codon_table = {
     'ATA':'I', 'ATC':'I', 'ATT':'I', 'ATG':'M',
